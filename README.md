@@ -1,276 +1,349 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=34&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&height=80&lines=Hi+👋+I'm+Bala+Manikanta;Full+Stack+Developer;AI+Engineer;Machine+Learning+Enthusiast;Python+Developer;Building+Intelligent+Software" />
-
 # Bala Manikanta
 
-### Full Stack Developer • AI Engineer • Python Developer
+### AI Engineer • Software Engineer • Full Stack Developer
 
-*"Building AI-powered software that solves real-world problems."*
+<p>
+Building practical AI systems, intelligent applications, and scalable software.
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=BALAMANIKANTA29&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+<p>
+<a href="https://github.com/BALAMANIKANTA29">
+<img src="https://img.shields.io/badge/GitHub-BALAMANIKANTA29-181717?style=flat-square&logo=github"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/bala-manikanta-naradala-43744728b/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin"/>
+</a>
+</p>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+## 👋 About
 
-Hi! I'm **Bala Manikanta**, a **Final-Year B.Tech Computer Science & Engineering** student at **Kakinada Institute of Engineering and Technology (KIET).**
+I'm **Bala Manikanta**, a Final-Year **B.Tech Computer Science & Engineering** student focused on **Artificial Intelligence, Generative AI, and Full-Stack Software Engineering**.
 
-I'm passionate about building scalable software, AI-powered applications, and full-stack web solutions that solve real-world problems.
+I build end-to-end applications that combine intelligent models with reliable software systems — from **AI meeting assistants and RAG pipelines to full-stack platforms and developer-focused tools**.
 
-I love transforming ideas into production-ready applications by combining:
+My engineering interests include:
 
-- 🤖 Artificial Intelligence
-- 🌐 Full Stack Development
-- 🧠 Machine Learning
-- ⚡ Backend Development
-- ☁️ Modern Web Technologies
+* **Generative AI & LLM Applications**
+* **RAG & Semantic Search**
+* **AI Agents**
+* **Machine Learning & NLP**
+* **Python Backend Development**
+* **React & TypeScript**
+* **Node.js & REST APIs**
+* **Database Design**
+* **Cloud & Application Deployment**
 
-Currently looking for opportunities as:
+I'm currently seeking opportunities in:
 
-- Software Engineer
-- Full Stack Developer
-- AI Engineer
-- Python Developer
-
----
-
-# 🎓 Education
-
-🏫 **Kakinada Institute of Engineering and Technology**
-
-🎓 B.Tech – Computer Science & Engineering
-
-📍 Andhra Pradesh, India
-
-🎯 Final Year Student
+> **Software Engineering · AI Engineering · Full Stack Development · Python Development**
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Engineering Projects
+
+### 🎙️ AI Meeting Assistant
+
+**AI-powered meeting intelligence platform**
+
+Transforms meeting recordings and notes into structured, searchable knowledge.
+
+**Engineering Highlights**
+
+* Browser-based audio recording
+* AI-powered transcription workflow
+* Automated meeting summarization
+* Action-item extraction
+* Follow-up email generation
+* Semantic meeting search
+* Multi-language translation
+* Meeting analytics
+* Authentication & authorization
+* Meeting lifecycle management
+* Recycle Bin and recovery
+
+**Stack**
+
+`React` `TypeScript` `Node.js` `Express.js` `Gemini API` `Vite` `Tailwind CSS`
+
+**Focus:** `Generative AI` `NLP` `Full Stack` `AI Applications`
 
 ---
 
-## 🎓 Student Attendance & Class Management System
+### 📄 AI Resume Analyzer
 
-Enterprise-level academic management platform designed to digitize classroom operations.
+**Intelligent resume-to-job matching system**
 
-### Features
+Analyzes resumes against job descriptions and identifies strengths, weaknesses, and skill gaps.
 
-- ✅ Student Attendance Management
-- ✅ Faculty Dashboard
-- ✅ Student Dashboard
-- ✅ Parent Information Management
-- ✅ Voice Enabled AI Assistant
-- ✅ Backlog Analytics
-- ✅ Attendance Reports
-- ✅ PDF Generation
-- ✅ Excel Export
-- ✅ Local First Synchronization
-- ✅ Secure REST APIs
+**Engineering Highlights**
 
-### Tech Stack
+* Resume parsing
+* Job description analysis
+* ATS-style matching
+* NLP preprocessing
+* Skill extraction
+* Similarity scoring
+* Skill-gap analysis
+* Resume improvement recommendations
 
-React.js • Node.js • Express.js • SQLite • Tailwind CSS • REST API
+**Stack**
 
----
+`Python` `Flask` `Scikit-learn` `spaCy` `Pandas` `NumPy` `React`
 
-## 🤖 AI Resume Analyzer
-
-AI-powered recruitment assistant that analyzes resumes against job descriptions.
-
-### Features
-
-- ✅ ATS Match Score
-- ✅ Resume Parsing
-- ✅ Skill Gap Prediction
-- ✅ Job Description Matching
-- ✅ TF-IDF Similarity
-- ✅ Jaccard Similarity
-- ✅ NLP Processing
-- ✅ Resume Suggestions
-
-### Tech Stack
-
-React • Flask • Python • Scikit-learn • spaCy • Pandas • NumPy
+**Focus:** `Machine Learning` `NLP` `Information Retrieval`
 
 ---
 
-## 🎙 AI Meeting Assistant
+### 🎓 Student Attendance & Class Management System
 
-A complete AI meeting productivity platform.
+**Full-stack academic management platform**
 
-### Features
+Designed to digitize classroom operations and provide actionable academic insights.
 
-- ✅ Browser Audio Recording
-- ✅ Meeting Upload
-- ✅ Speaker Transcription
-- ✅ AI Summary
-- ✅ Action Item Extraction
-- ✅ AI Follow-up Email
-- ✅ JWT Authentication
-- ✅ Smart Search
-- ✅ Meeting History
-- ✅ Secure Login
+**Engineering Highlights**
 
-### Tech Stack
+* Attendance management
+* Faculty & student dashboards
+* Attendance analytics
+* Backlog tracking
+* Report generation
+* Excel export
+* AI assistant
+* REST API architecture
+* Local-first data synchronization
 
-React • Node.js • Express.js • MongoDB • OpenAI API • JWT
+**Stack**
 
----
+`React` `Node.js` `Express.js` `SQLite` `Tailwind CSS`
 
-# 💻 Tech Stack
-
-## Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css"/>
-</p>
-
-## Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap"/>
-</p>
-
-## Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
-</p>
-
-## Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite"/>
-</p>
-
-## AI / ML
-
-- Machine Learning
-- Natural Language Processing
-- Scikit-learn
-- Pandas
-- NumPy
-- Matplotlib
-- spaCy
-- OpenAI API
-
-## Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
-</p>
+**Focus:** `Full Stack` `REST APIs` `Data Management`
 
 ---
 
-# 🧠 Core Skills
+# 🧠 Technical Expertise
 
-- Full Stack Development
-- Python Development
-- REST APIs
-- AI Applications
-- Machine Learning
-- Problem Solving
-- Data Structures & Algorithms
-- Git & GitHub
-- Responsive UI Development
-- Backend API Development
+### Artificial Intelligence
+
+`Generative AI` `LLMs` `RAG` `AI Agents` `NLP` `Semantic Search` `Prompt Engineering`
+
+### Machine Learning
+
+`Scikit-learn` `spaCy` `Pandas` `NumPy` `Matplotlib`
+
+### Programming
+
+`Python` `Java` `JavaScript` `TypeScript`
+
+### Frontend
+
+`React` `Vite` `Tailwind CSS` `HTML` `CSS`
+
+### Backend
+
+`Node.js` `Express.js` `Flask` `REST APIs`
+
+### Databases
+
+`MongoDB` `MySQL` `SQLite` `PostgreSQL` `Vector Databases`
+
+### Developer Tools
+
+`Git` `GitHub` `VS Code` `Postman` `Docker` `Vercel`
 
 ---
 
-# 🌱 Currently Learning
+# 🏗️ Engineering Focus
 
-- Agentic AI
-- LangChain
-- RAG Applications
-- Docker
-- CI/CD
-- Cloud Deployment
-- System Design
-- Vector Databases
+I'm particularly interested in building systems around:
+
+```text
+┌──────────────────────────────────────────────────────┐
+│                    AI APPLICATIONS                    │
+├──────────────────────────────────────────────────────┤
+│                                                      │
+│  LLMs ──► RAG ──► Retrieval ──► Generation          │
+│              │                                       │
+│              ├──► Semantic Search                    │
+│              │                                       │
+│              └──► AI Agents                          │
+│                                                      │
+│  Frontend ──► APIs ──► Backend ──► Database          │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+```
+
+I care about more than making an AI demo work.
+
+My focus is on building systems that are:
+
+**Reliable • Secure • Maintainable • Scalable • User-focused**
 
 ---
 
-# 🏆 GitHub Analytics
+# 🔬 Currently Exploring
+
+### Generative AI
+
+* LLM application architecture
+* Prompt engineering
+* RAG pipelines
+* Embedding models
+* Vector databases
+* Retrieval strategies
+* Reranking
+* AI agents
+
+### Software Engineering
+
+* System design
+* API architecture
+* Authentication & authorization
+* Database architecture
+* Docker
+* CI/CD
+* Cloud deployment
+* Production debugging
+
+---
+
+# 📈 Engineering Mindset
+
+I approach projects through the complete development lifecycle:
+
+```text
+Problem
+   ↓
+Requirements
+   ↓
+Architecture
+   ↓
+Implementation
+   ↓
+Testing
+   ↓
+Debugging
+   ↓
+Deployment
+   ↓
+Iteration
+```
+
+I'm especially interested in understanding **why a system works**, not just making it work.
+
+---
+
+# 🧩 What I Bring
+
+### Problem Solving
+
+Breaking complex problems into practical engineering solutions.
+
+### AI + Software
+
+Combining AI capabilities with real application architecture.
+
+### Full-Stack Thinking
+
+Understanding the complete flow from UI → API → backend → database.
+
+### Continuous Learning
+
+Actively exploring modern AI engineering and production software practices.
+
+### Project-Based Learning
+
+Turning concepts into working applications rather than learning technologies only through theory.
+
+---
+
+# 💼 Open to Opportunities
+
+I'm currently looking for **entry-level software engineering and AI-focused opportunities** where I can contribute to real products while growing as an engineer.
+
+### Interested Roles
+
+* Software Engineer
+* AI Engineer
+* Generative AI Engineer
+* Full Stack Developer
+* Python Developer
+* Machine Learning Engineer
+
+### Interested Domains
+
+`Artificial Intelligence`
+`Generative AI`
+`SaaS`
+`Developer Tools`
+`Automation`
+`Intelligent Applications`
+
+---
+
+# 🤝 Let's Build
+
+I'm open to collaborating on:
+
+* AI/ML applications
+* RAG systems
+* AI agents
+* Full-stack products
+* Open-source projects
+* Developer tools
+* Hackathons
+* Research-oriented projects
+
+---
+
+# 📊 GitHub
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BALAMANIKANTA29&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=BALAMANIKANTA29&show_icons=true&hide_border=true&theme=transparent"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=BALAMANIKANTA29&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BALAMANIKANTA29&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BALAMANIKANTA29&layout=compact&hide_border=true&theme=transparent"/>
 
 </div>
 
 ---
 
-# 📈 Contribution Graph
+# 🔥 Consistency
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BALAMANIKANTA29&theme=tokyo-night"/>
+<img src="https://streak-stats.demolab.com?user=BALAMANIKANTA29&hide_border=true&theme=transparent"/>
 
 </div>
 
 ---
 
-# 🏅 GitHub Trophies
+# 📫 Connect
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=BALAMANIKANTA29&theme=tokyonight&no-frame=true&margin-w=15"/>
-
-</div>
-
----
-
-
-# 🤝 Open to Collaborate
-
-I'm always interested in collaborating on:
-
-- AI Projects
-- Machine Learning
-- Full Stack Applications
-- Python Projects
-- Open Source
-- Hackathons
-- Research Projects
-
----
-
-# 📬 Connect With Me
-
-<p align="center">
 
 <a href="https://github.com/BALAMANIKANTA29">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/bala-manikanta-naradala-43744728b/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-</p>
-
----
-
-# 💡 Quote
-
-> **"Every technology I learn becomes a real project."**
+</div>
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### Building intelligent software. Learning continuously. Shipping consistently.
 
-If you like my projects, consider giving them a ⭐.
-
-<img src="https://visitor-badge.laobi.icu/badge?page_id=BALAMANIKANTA29.BALAMANIKANTA29"/>
+⭐ If you find something useful in my repositories, feel free to explore or connect.
 
 </div>
