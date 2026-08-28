@@ -300,30 +300,6 @@ I'm open to collaborating on:
 * Hackathons
 * Research-oriented projects
 
----
-
-# 📊 GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BALAMANIKANTA29&show_icons=true&hide_border=true&theme=transparent"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BALAMANIKANTA29&layout=compact&hide_border=true&theme=transparent"/>
-
-</div>
-
----
-
-# 🔥 Consistency
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=BALAMANIKANTA29&hide_border=true&theme=transparent"/>
-
-</div>
-
----
-
 # 📫 Connect
 
 <div align="center">
